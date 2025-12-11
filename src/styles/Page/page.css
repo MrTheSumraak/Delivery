@@ -1,0 +1,13 @@
+:root {
+  --font: 'Roboto', sans-serif;
+}
+
+.pageWrapper {
+  width: clamp(20rem, 75rem, 120rem);
+  max-width: 1200px;
+  font-family: var(--font, sans-serif);
+}
+
+h2, h3 {
+  font-weight: 700;
+}

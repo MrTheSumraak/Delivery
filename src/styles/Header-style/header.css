@@ -1,0 +1,90 @@
+:root {
+  --backgrBtn-login: #1890FF;
+
+  /* экран от 320px до 1920px */
+  --margin-header: clamp(2rem, 5vw, 3.5rem);
+  --margin-end-header: 40px;
+  --max-width-header: clamp(20rem, 80rem, 75rem);
+  --font-size-header: clamp(0.9rem, 1vw, 1.2rem);
+
+  --gap-logo: clamp(0.5rem, 1vw, 0.9rem);
+  --logo-size: clamp(2rem, 3vw, 2.5rem);
+
+  --gap-header-btn: clamp(0.5rem, 1vw, 0.8rem);
+  --btn-font-size: clamp(1rem, 1.2vw, 1.25rem);
+  --btn-border-width: clamp(0.05rem, 0.1rem, 0.1rem);
+
+  --btn-padding-inline: clamp(0.8rem, 2vw, 1.2rem);
+
+  --gap-btn-inner: clamp(0.2rem, 0.5vw, 0.4rem);
+
+  --img-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-block-start: var(--margin-header);
+  max-width: var(--max-width-header);
+  /* width: var(--max-width-header); */
+  font-size: var(--font-size-header);
+  font-weight: 400;
+
+  margin-block-end: var(--margin-end-header);
+}
+
+.logoContainer {
+  display: flex;
+  flex-direction: row;
+  column-gap: var(--gap-logo);
+}
+
+.logo {
+  width: var(--logo-size);
+  max-height: var(--logo-size);
+  aspect-ratio: 1;
+}
+
+.logoText {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+
+.headerButton {
+  display: flex;
+  flex-direction: row;
+  column-gap: var(--gap-header-btn);
+}
+
+.btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  column-gap: var(--gap-btn-inner);
+  font-size: var(--btn-font-size);
+  font-weight: 400;
+  border-width: var(--btn-border-width);
+}
+
+.login {
+  background-color: var(--backgrBtn-login);
+  border: 1px solid var(--backgrBtn-login);
+  color: white;
+  padding-inline: var(--btn-padding-inline);
+}
+
+.basket {
+  background-color: inherit;
+  color: black;
+  border-color: #D9D9D9;
+}
+
+.imgHeader {
+  width: var(--img-size);
+  height: var(--img-size);
+}
